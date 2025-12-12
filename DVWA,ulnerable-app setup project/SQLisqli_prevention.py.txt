@@ -1,0 +1,13 @@
+import mysql.connector
+
+db = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="",
+    database="dvwa"
+)
+
+cursor = db.cursor(prepared=True)
+query = "SELECT * FROM users WHERE id = ?"
+cursor.execute(query, (1,))
+print(cursor.fetchall())

@@ -1,0 +1,6 @@
+# Burp Suite Intercept
+
+Steps:
+1. Enable Proxy Intercept.
+2. Capture Login Request.
+3. Modify parameters.

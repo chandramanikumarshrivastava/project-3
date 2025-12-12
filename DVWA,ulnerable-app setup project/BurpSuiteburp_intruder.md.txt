@@ -1,0 +1,6 @@
+# Burp Intruder Attack
+
+Steps:
+1. Send request to Intruder.
+2. Add payload positions.
+3. Run fuzzing.
